@@ -4,18 +4,21 @@ three registers
 - CNF3
 
 three fields
-- CNF1.SJW1<7,1>
-- CNF1.SJW0<6,1>
-- CNF1.BRP<5,6>
 
-- CNF2.BTLMODE<7,1> 
-- CNF2.SAM<6,1>
-- CNF2.PHSEG1<3, 3>
-- CNF2.PRSEG2<2, 1>
+- CNF1.SJW1<7,1> Synchronization Jump Width Length
+- CNF1.SJW0<6,1>
+- CNF1.BRP<5,6> Baud Rate Prescaler
+
+- CNF2.BTLMODE<7,1> PS2 bit time length
+- CNF2.SAM<6,1> Sample point configuration
+- CNF2.PHSEG1<3, 3> PS1 length
+- CNF2.PRSEG2<2, 1> Propagation segment length
 - CNF2.PRSEG1<1,1>
 - CNF2.PRSEG0<0,0>
 
-- CNF3.SOF<7,1>
-- CNF3.WAKFIL<6,1>
-- CNF3.PHSEG2<0,3>
+> Not clear why SJWn, BRPn, PRSEGn, etc
+
+- CNF3.SOF<7,1> Start of frame signal
+- CNF3.WAKFIL<6,1> Wake-up filter
+- CNF3.PHSEG2<0,3> PS2 length
 
