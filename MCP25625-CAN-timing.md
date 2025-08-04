@@ -1,0 +1,21 @@
+three registers
+- CNF1
+- CNF2
+- CNF3
+
+three fields
+- CNF1.SJW1<7,1>
+- CNF1.SJW0<6,1>
+- CNF1.BRP<5,6>
+
+- CNF2.BTLMODE<7,1> 
+- CNF2.SAM<6,1>
+- CNF2.PHSEG1<3, 3>
+- CNF2.PRSEG2<2, 1>
+- CNF2.PRSEG1<1,1>
+- CNF2.PRSEG0<0,0>
+
+- CNF3.SOF<7,1>
+- CNF3.WAKFIL<6,1>
+- CNF3.PHSEG2<0,3>
+
