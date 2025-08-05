@@ -26,10 +26,17 @@ three registers
 ``CNF1 = 0x40``
 - synchronizationJumpWidthLength = 0
 - baudRatePrescalar = 0x40=64
+
 ``CNF2 = 0xF6 // 0b11110110``
 - PS2 bit time length = 1
 - samplePointConfiguration = 1
 - ps1Length = 6
 - Propagation segment length = 6
+
+``CNF3 = 0x84 // 0b10000100``
+- startOfFrame = 1
+- wakeUpFilter = 0
+- ps2Length = 4
+
 
 
