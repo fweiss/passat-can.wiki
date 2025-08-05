@@ -1,9 +1,10 @@
+## overview
 three registers
 - CNF1
 - CNF2
 - CNF3
 
-three fields
+## registers
 
 - CNF1.SJW<6.2> Synchronization Jump Width Length
 - CNF1.BRP<5,6> Baud Rate Prescaler
@@ -21,7 +22,7 @@ three fields
 - CNF3.WAKFIL<6,1> Wake-up filter
 - CNF3.PHSEG2<0,3> PS2 length
 
-actual
+## actual
 ``CNF1 = 0x40``
 - synchronizationJumpWidthLength = 0
 - baudRatePrescalar = 0x40=64
