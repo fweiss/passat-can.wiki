@@ -5,13 +5,16 @@ configuration mode
 - clears error registers
 - CANCTRL.REGOP
 
-## timing
+## CAN bit time [3.8]
+
+
+## Bit time configuration registers [4.4]
 three registers
 - CNF1
 - CNF2
 - CNF3
 
-## registers
+## Logical register fields
 
 - CNF1.SJW<6.2> Synchronization Jump Width Length
 - CNF1.BRP<5,6> Baud Rate Prescaler
@@ -23,11 +26,11 @@ three registers
 - CNF2.PRSEG1<1,1>
 - CNF2.PRSEG0<0,0>
 
-> Not clear why SJWn, BRPn, PRSEGn, etc
-
 - CNF3.SOF<7,1> Start of frame signal
 - CNF3.WAKFIL<6,1> Wake-up filter
 - CNF3.PHSEG2<0,3> PS2 length
+
+> Not clear why SJWn, BRPn, PRSEGn, etc
 
 ## actual
 ``CNF1 = 0x40`` // 0b0100000
