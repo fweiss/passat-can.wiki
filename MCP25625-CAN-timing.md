@@ -1,4 +1,11 @@
 ## overview
+configuration mode
+- registers CNF1, CNF2, CNF3, TXRTSCTRL, acceptance filter registers
+- power up
+- clears error registers
+- CANCTRL.REGOP
+
+## timing
 three registers
 - CNF1
 - CNF2
@@ -23,12 +30,12 @@ three registers
 - CNF3.PHSEG2<0,3> PS2 length
 
 ## actual
-``CNF1 = 0x40``
+``CNF1 = 0x40`` // 0b0100000
 - synchronizationJumpWidthLength = 0
 - baudRatePrescalar = 0x40=64
 
 ``CNF2 = 0xF6 // 0b11110110``
-- PS2 bit time length = 1
+- PS2_bit_time_length = 1
 - samplePointConfiguration = 1
 - ps1Length = 6
 - Propagation segment length = 6
