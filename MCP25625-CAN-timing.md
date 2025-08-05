@@ -5,8 +5,7 @@ three registers
 
 three fields
 
-- CNF1.SJW1<7,1> Synchronization Jump Width Length
-- CNF1.SJW0<6,1>
+- CNF1.SJW<6.2> Synchronization Jump Width Length
 - CNF1.BRP<5,6> Baud Rate Prescaler
 
 - CNF2.BTLMODE<7,1> PS2 bit time length
@@ -21,4 +20,15 @@ three fields
 - CNF3.SOF<7,1> Start of frame signal
 - CNF3.WAKFIL<6,1> Wake-up filter
 - CNF3.PHSEG2<0,3> PS2 length
+
+actual
+``CNF1 = 0x40``
+- synchronizationJumpWidthLength = 0
+- baudRatePrescalar = 0x40=64
+``CNF2 = 0xF6 // 0b11110110``
+- PS2 bit time length = 1
+- samplePointConfiguration = 1
+- ps1Length = 6
+- Propagation segment length = 6
+
 
